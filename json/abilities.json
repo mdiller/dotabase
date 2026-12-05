@@ -19584,7 +19584,7 @@
 		"name": "axe_one_man_army",
 		"localized_name": "One Man Army",
 		"hero_id": 2,
-		"behavior": "passive|hidden",
+		"behavior": "passive|hidden|force_no_innate_ui",
 		"dispellable": "no",
 		"ability_special": [
 			{
@@ -19613,7 +19613,7 @@
 		"shard_upgrades": false,
 		"innate": true,
 		"json_data": {
-			"AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN",
+			"AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI",
 			"SpellDispellableType": "SPELL_DISPELLABLE_NO",
 			"MaxLevel": "1",
 			"IsBreakable": "1",
@@ -25439,7 +25439,7 @@
 		"name": "ursa_maul",
 		"localized_name": "Maul",
 		"hero_id": 70,
-		"behavior": "passive|not_learnable",
+		"behavior": "passive|not_learnable|force_no_innate_ui|hidden",
 		"ability_special": [
 			{
 				"key": "health_as_damage_pct",
@@ -25456,7 +25456,7 @@
 		"shard_upgrades": false,
 		"innate": true,
 		"json_data": {
-			"AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE",
+			"AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI | DOTA_ABILITY_BEHAVIOR_HIDDEN",
 			"MaxLevel": "1",
 			"Innate": "1",
 			"IsBreakable": "1",
@@ -36367,7 +36367,7 @@
 		"name": "largo_encore",
 		"localized_name": "Encore",
 		"hero_id": 155,
-		"behavior": "passive|hidden",
+		"behavior": "passive|hidden|force_no_innate_ui",
 		"ability_special": [
 			{
 				"key": "buff_amplification",
@@ -36392,7 +36392,7 @@
 		"shard_description": "Whenever Largo applies a Unit Target buff to a friendly hero, he also gets the buff.\n\nIf Largo targets himself, the buff is also applied to the nearest allied hero within the cast range of the targeted ability.",
 		"innate": true,
 		"json_data": {
-			"AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN",
+			"AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI",
 			"MaxLevel": "1",
 			"Innate": "1",
 			"IsBreakable": "1",
@@ -42501,14 +42501,14 @@
 		"id": 1877,
 		"name": "seasonal_dark_carnival_balloon",
 		"localized_name": "Carnival Balloon",
-		"behavior": "point|unit_target|not_learnable",
+		"behavior": "point|unit_target|not_learnable|ignore_silence",
 		"target_team": "both",
 		"cast_range": "800",
 		"cast_point": "0.2",
 		"cooldown": "0",
 		"damage": "0",
 		"mana_cost": "0",
-		"charges": "5 10",
+		"charges": "10",
 		"ability_special": [
 			{
 				"key": "speed",
@@ -42548,15 +42548,11 @@
 			},
 			{
 				"key": "multi_spawn",
-				"value": "0 0 0 0 1"
+				"value": "1"
 			},
 			{
 				"key": "different_types",
 				"value": "0 0 1"
-			},
-			{
-				"key": "additional_charges_after_max_level",
-				"value": "5"
 			}
 		],
 		"icon": "/panorama/images/spellicons/attribute_bonus_png.png",
@@ -42568,16 +42564,15 @@
 		"shard_upgrades": false,
 		"innate": false,
 		"json_data": {
-			"AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE",
+			"AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE",
 			"AbilityUnitTargetTeam": "DOTA_UNIT_TARGET_TEAM_BOTH",
 			"AbilityUnitTargetType": "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC",
 			"AbilityCastAnimation": "ACT_INVALID",
 			"MaxLevel": "1",
-			"AssociatedLevelItemDef": "34475",
 			"AbilityTextureName": "consumables/dark_carnival_balloon",
 			"AbilityCastRange": "800",
 			"AbilityCastPoint": "0.2",
-			"AbilityCharges": "5 10",
+			"AbilityCharges": "10",
 			"AbilityChargeRestoreTime": "0",
 			"AbilityCooldown": "60 60 40 40",
 			"AbilityDamage": "0",
@@ -42611,10 +42606,9 @@
 					"value": "0.6"
 				},
 				"multi_spawn": {
-					"value": "0 0 0 0 1"
+					"value": "1"
 				},
-				"different_types": "0 0 1",
-				"additional_charges_after_max_level": "5"
+				"different_types": "0 0 1"
 			}
 		}
 	},
@@ -42622,13 +42616,13 @@
 		"id": 1878,
 		"name": "seasonal_dark_carnival_firework",
 		"localized_name": "Carnival Firework",
-		"behavior": "directional|point|not_learnable",
+		"behavior": "directional|point|not_learnable|ignore_silence",
 		"cast_range": "1200",
 		"cast_point": "0",
 		"cooldown": "0",
 		"damage": "0",
 		"mana_cost": "0",
-		"charges": "5 10",
+		"charges": "10",
 		"ability_special": [
 			{
 				"key": "radius",
@@ -42644,11 +42638,7 @@
 			},
 			{
 				"key": "explosion_type",
-				"value": "1 1 2 2 3"
-			},
-			{
-				"key": "additional_charges_after_max_level",
-				"value": "5"
+				"value": "3"
 			}
 		],
 		"icon": "/panorama/images/spellicons/attribute_bonus_png.png",
@@ -42660,14 +42650,13 @@
 		"shard_upgrades": false,
 		"innate": false,
 		"json_data": {
-			"AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE",
+			"AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE",
 			"AbilityCastAnimation": "ACT_INVALID",
 			"MaxLevel": "1",
-			"AssociatedLevelItemDef": "34476",
 			"AbilityTextureName": "consumables/dark_carnival_fireworks",
 			"AbilityCastRange": "1200",
 			"AbilityCastPoint": "0.0",
-			"AbilityCharges": "5 10",
+			"AbilityCharges": "10",
 			"AbilityChargeRestoreTime": "0",
 			"AbilityCooldown": "60 60 40 40",
 			"AbilityDamage": "0",
@@ -42682,8 +42671,7 @@
 				"linger_duration": {
 					"value": "5"
 				},
-				"explosion_type": "1 1 2 2 3",
-				"additional_charges_after_max_level": "5"
+				"explosion_type": "3"
 			}
 		}
 	},
@@ -42691,14 +42679,14 @@
 		"id": 1879,
 		"name": "seasonal_dark_carnival_pie",
 		"localized_name": "Carnival Pie",
-		"behavior": "unit_target|not_learnable",
+		"behavior": "unit_target|not_learnable|ignore_silence",
 		"target_team": "both",
 		"cast_range": "1200",
 		"cast_point": "0",
 		"cooldown": "0",
 		"damage": "0",
 		"mana_cost": "0",
-		"charges": "5 10",
+		"charges": "10",
 		"ability_special": [
 			{
 				"key": "projectile_speed",
@@ -42711,10 +42699,6 @@
 			{
 				"key": "bounce",
 				"value": "0 0 1"
-			},
-			{
-				"key": "additional_charges_after_max_level",
-				"value": "5"
 			}
 		],
 		"icon": "/panorama/images/spellicons/attribute_bonus_png.png",
@@ -42726,16 +42710,16 @@
 		"shard_upgrades": false,
 		"innate": false,
 		"json_data": {
-			"AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE",
+			"AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE",
 			"AbilityUnitTargetTeam": "DOTA_UNIT_TARGET_TEAM_BOTH",
 			"AbilityUnitTargetType": "DOTA_UNIT_TARGET_HERO",
+			"AbilityUnitTargetFlags": "DOTA_UNIT_TARGET_FLAG_OUT_OF_WORLD",
 			"AbilityCastAnimation": "ACT_INVALID",
 			"MaxLevel": "1",
-			"AssociatedLevelItemDef": "34479",
 			"AbilityTextureName": "consumables/dark_carnival_pie",
 			"AbilityCastRange": "1200",
 			"AbilityCastPoint": "0.0",
-			"AbilityCharges": "5 10",
+			"AbilityCharges": "10",
 			"AbilityChargeRestoreTime": "0",
 			"AbilityCooldown": "60 60 60 40",
 			"AbilityDamage": "0",
@@ -42745,8 +42729,7 @@
 					"value": "1100"
 				},
 				"golden_pie": "0 0 0 0 1",
-				"bounce": "0 0 1",
-				"additional_charges_after_max_level": "5"
+				"bounce": "0 0 1"
 			}
 		}
 	},
@@ -68182,7 +68165,7 @@
 		"spell_immunity": "yes",
 		"cast_range": "1000",
 		"cast_point": "0.2",
-		"cooldown": "100",
+		"cooldown": "80",
 		"mana_cost": "125 250 375",
 		"ability_special": [
 			{
@@ -68267,7 +68250,7 @@
 			"AbilityCastRange": "1000",
 			"AbilityCastPoint": "0.2",
 			"AbilityCastAnimation": "ACT_DOTA_CAST_ABILITY_4",
-			"AbilityCooldown": "100.0 100.0 100.0",
+			"AbilityCooldown": "80 80 80",
 			"AbilityManaCost": "125 250 375",
 			"AbilityValues": {
 				"duration": "30.0",
